@@ -5,6 +5,7 @@ public abstract class Ticket {
     private final int priority; // 1 (low) .. 5 (high)
     private final int daysOpen;
 
+
     public Ticket(int id, String requester, int priority, int daysOpen) {
         if (priority < 1 || priority > 5) throw new IllegalArgumentException("priority must be 1..5");
         if (daysOpen < 0) throw new IllegalArgumentException("daysOpen must be >= 0");

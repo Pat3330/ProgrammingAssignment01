@@ -37,6 +37,7 @@ public class HardwareTicket extends Ticket {
         if (getDeviceType().equalsIgnoreCase("Printer")) {
             score += 5;
         }
+
         return score;
     }
 }

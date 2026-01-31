@@ -87,6 +87,7 @@ public class TicketBoard {
         int low = 0;
         int high = tickets.length - 1;
 
+
         while (low <= high) {
             int mid = (low + high) / 2;
             int midId = tickets[mid].getId();
