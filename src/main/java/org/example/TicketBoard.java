@@ -99,7 +99,7 @@ public class TicketBoard {
                 low = mid + 1;
             } else {
                 high = mid - 1;
-            }
+             }
         }
         return null;
     }
