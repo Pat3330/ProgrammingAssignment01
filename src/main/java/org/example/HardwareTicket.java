@@ -29,7 +29,14 @@ public class HardwareTicket extends Ticket {
     // -----------------------------------------
     @Override
     public int urgencyScore() {
-        // TODO #2
-        return -1;
+        int score = getPriority() * 10 + getDaysOpen() * 2;
+        if (isLabCritical()) {
+            score += 20;
+        }
+        score += Math.min(getAffectedUsers(), 30);
+        if (getDeviceType().equalsIgnoreCase("Printer")) {
+            score += 5;
+        }
+        return score;
     }
 }

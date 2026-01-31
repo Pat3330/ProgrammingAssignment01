@@ -84,7 +84,22 @@ public class TicketBoard {
     // Implement iterative binary search on the array.
     // ---------------------------------------------------------
     public Ticket findByIdBinarySearch(int id) {
-        // TODO #5
+        int low = 0;
+        int high = tickets.length - 1;
+
+        while (low <= high) {
+            int mid = (low + high) / 2;
+            int midId = tickets[mid].getId();
+
+            if (midId == id){
+                return tickets[mid];
+            }
+            else if (midId < id) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
         return null;
     }
 
